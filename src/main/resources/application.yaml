@@ -12,7 +12,18 @@ spring:
     config:
       username: ${CONFIG_USERNAME}
       password: ${CONFIG_PASSWORD}
-  
+  rabbitmq:
+    host: localhost
+    port: 4672
+    username: guest
+    password: guest
+
+  management:
+    endpoints:
+      web:
+        exposure:
+          include: "health,info,refresh"
+
   # Profillarni ham shu yerda aktivlashtirishimiz mumkin (lekin tashqaridan bergan yaxshiroq)
   # profiles:
   #   active: dev 

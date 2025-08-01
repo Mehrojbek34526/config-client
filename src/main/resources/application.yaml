@@ -1,0 +1,18 @@
+# Servis nomi
+spring:
+  profiles:
+    active: dev
+  application:
+    name: client1
+  
+  # MUHIM: Mana shu yangi qatorlar!
+  config:
+    import: "configserver:http://localhost:8888" # Config Server manzilini shu yerda ko'rsatamiz
+  cloud:
+    config:
+      username: ${CONFIG_USERNAME}
+      password: ${CONFIG_PASSWORD}
+  
+  # Profillarni ham shu yerda aktivlashtirishimiz mumkin (lekin tashqaridan bergan yaxshiroq)
+  # profiles:
+  #   active: dev 
